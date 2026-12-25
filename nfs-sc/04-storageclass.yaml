@@ -1,0 +1,9 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: nfs-client
+provisioner: kubernetes.provisioner/nfs
+reclaimPolicy: Retain
+mountOptions:
+  - nfsvers=4.1
+  - hard
